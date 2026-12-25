@@ -200,7 +200,7 @@ redis-learning-lab/
 
 ## 👨‍💻 Author
 
-**Your Name** · [GitHub](https://github.com/YOUR_USERNAME)
+**Sanket Jain** · [GitHub](https://github.com/sanketjain2018)
 
 ---
 
